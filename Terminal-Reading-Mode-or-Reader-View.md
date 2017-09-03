@@ -1,6 +1,6 @@
 Here are some techniques to read news in a clean, ad-free environment without leaving your terminal. All of them use the [Mercury Web Parser](https://mercury.postlight.com/web-parser/) indirectly.
 
-#### Using [Justread](http://justread.mpgarate.com/)
+#### Using [JustRead](http://justread.mpgarate.com/)
 
 You can fetch cleansed data from JustRead by tweaking the url you want to fetch. Save the following script as `reader`:
 
