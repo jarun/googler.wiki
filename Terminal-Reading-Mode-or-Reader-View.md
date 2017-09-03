@@ -9,6 +9,7 @@ You can fetch cleansed data from JustRead by tweaking the url you want to fetch.
 
 elinks "http://justread.mpgarate.com/read?url=$1"
 ```
+Note that the cmdline web browser `elinks` is used in the script.
 
 #### Using [reader](https://github.com/zyocum/reader)
 
@@ -19,12 +20,13 @@ elinks "http://justread.mpgarate.com/read?url=$1"
 ```
 #!/bin/sh
 
-./reader.py $1 -k vicAYg9f2lbo4QGLKrC1UhBUecDsfBeENXqybjZG -w 100 | jq -r '[
+reader.py $1 -k vicAYg9f2lbo4QGLKrC1UhBUecDsfBeENXqybjZG -w 100 | jq -r '[
     (if .title then "# "+.title else empty end),
     (if .author then .author else empty end),
     .content.text
-] | join("\n\n")' | less
+] | join("\n\n")' | $PAGER
 ```
+Note that the text is piped to the `PAGER`.
 
 #### Invoke reader
 
