@@ -26,7 +26,7 @@ reader.py $1 -k mercury_key -w 100 | jq -r '[
     .content.text
 ] | join("\n\n")' | $PAGER
 ```
-Note that mercury_key needs to be placed with the API key generated in step 2. The text is piped to the `PAGER`.
+Note that _mercury_key_ needs to be placed with the API key generated in step 2. The text is piped to the `PAGER`.
 
 #### Invoke reader
 
