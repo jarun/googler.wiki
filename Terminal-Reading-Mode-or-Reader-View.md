@@ -2,7 +2,7 @@
 <a href="https://asciinema.org/a/136113"><img src="https://asciinema.org/a/136113.png" alt="Asciicast"/></a>                      
 </p>
 
-Here are some techniques to read news in a clean, ad-free environment in your terminal with [`googler`](https://github.com/jarun/googler). All of them use the [Mercury Web Parser API](https://mercury.postlight.com/web-parser/) indirectly.
+Here are some techniques to read news in a clean, ad-free environment in your terminal with [`googler`](https://github.com/jarun/googler). All of them use the [Mercury Web Parser API](https://mercury.postlight.com/web-parser/) (in)directly.
 
 #### Using [JustRead](http://justread.mpgarate.com/)
 
