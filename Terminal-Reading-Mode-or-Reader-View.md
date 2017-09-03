@@ -8,20 +8,27 @@ Here are some techniques to read news in a clean, ad-free environment in your te
 
 #### Using [JustRead](http://justread.mpgarate.com/)
 
-You can fetch cleansed data from JustRead by tweaking the url you want to fetch. Save the following script as `reader`:
+You can fetch cleansed data from JustRead by tweaking the url you want to fetch.
+
+Install `elinks`. On Ubuntu:
+
+    sudo apt install elinks
+Save the following script as `reader`:
 
 ```
 #!/bin/bash
 
 elinks "http://justread.mpgarate.com/read?url=$1"
 ```
-Note that the cmdline web browser `elinks` is used in the script.
 
 #### Using [reader](https://github.com/zyocum/reader)
 
 1. Get the latest `reader.py` script. Save it in your path.
-2. Register and generate a personal API key at [Mercury Web Parser](https://mercury.postlight.com/web-parser/)
-3. Save the following script as `reader`:
+2. Install the dependencies. On Ubuntu:
+
+       sudo apt install python3-html2text jq
+3. Register and generate a personal API key at [Mercury Web Parser](https://mercury.postlight.com/web-parser/)
+4. Save the following script as `reader`:
 
 ```
 #!/bin/sh
