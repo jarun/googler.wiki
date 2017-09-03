@@ -20,13 +20,13 @@ Note that the cmdline web browser `elinks` is used in the script.
 ```
 #!/bin/sh
 
-reader.py $1 -k key_from_step_2 -w 100 | jq -r '[
+reader.py $1 -k mercury_key -w 100 | jq -r '[
     (if .title then "# "+.title else empty end),
     (if .author then .author else empty end),
     .content.text
 ] | join("\n\n")' | $PAGER
 ```
-Note that the text is piped to the `PAGER`.
+Note that mercury_key needs to be placed with the API key generated in step 2. The text is piped to the `PAGER`.
 
 #### Invoke reader
 
