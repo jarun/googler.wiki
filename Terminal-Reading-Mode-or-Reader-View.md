@@ -1,6 +1,8 @@
-<p align="center">                                                                                                                          
-<a href="https://asciinema.org/a/136113"><img src="https://asciinema.org/a/136113.png" alt="Asciicast"/></a>                      
+<p align="center">
+<a href="https://asciinema.org/a/136113"><img src="https://asciinema.org/a/136113.png" alt="Asciicast"/></a>
 </p>
+
+<p align="center"><i>Reader View in action!</i></p>
 
 Here are some techniques to read news in a clean, ad-free environment in your terminal with [`googler`](https://github.com/jarun/googler). All of them use the [Mercury Web Parser API](https://mercury.postlight.com/web-parser/) indirectly.
 
