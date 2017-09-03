@@ -20,7 +20,7 @@ Note that the cmdline web browser `elinks` is used in the script.
 ```
 #!/bin/sh
 
-reader.py $1 -k vicAYg9f2lbo4QGLKrC1UhBUecDsfBeENXqybjZG -w 100 | jq -r '[
+reader.py $1 -k key_from_step_2 -w 100 | jq -r '[
     (if .title then "# "+.title else empty end),
     (if .author then .author else empty end),
     .content.text
