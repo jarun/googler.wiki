@@ -45,7 +45,7 @@ reader.py $1 -k mercury_key -w 100 | jq -r '[
 ```
 Note that `mercury_key` needs to be replaced with the API key generated in step 2. The text is piped to the `PAGER`.
 
-#### Invoke reader
+#### Invoke reader from googler
 
 To invoke reader when reading news in `googler`, add the following alias in your shell's rc file:
 
