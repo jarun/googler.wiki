@@ -4,7 +4,7 @@
 
 <p align="center"><i>Reader View in action!</i></p>
 
-Here are some techniques to read news in a clean, ad-free environment in your terminal with [`googler`](https://github.com/jarun/googler). All of them use the [Mercury Web Parser API](https://mercury.postlight.com/web-parser/) indirectly.
+Looking for a distraction-free reading mode like the modern browsers have? Here are some techniques to read news in a clean, ad-free environment in your terminal with [`googler`](https://github.com/jarun/googler). All of them use the [Mercury Web Parser API](https://mercury.postlight.com/web-parser/) indirectly.
 
 #### Using [JustRead](http://justread.mpgarate.com/)
 
