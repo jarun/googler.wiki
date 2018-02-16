@@ -2,7 +2,7 @@
 - Update date and version in `googler.1`;
 - **Update [stable release URL](https://github.com/jarun/googler#downloading-a-single-file) in `README.md` (replace the version)**;
 - Update user agent string (Firefox version), if applicable;
-- Review https://github.com/jarun/googler/compare/v3.2...master (replace 3.2 with the last version) and update `CHANGELOG` accordingly;
+- Review https://github.com/jarun/googler/compare/v3.4...master (replace 3.4 with the last version) and update `CHANGELOG` accordingly;
 - Make sure [help text](https://github.com/jarun/googler#cmdline-options) in `README.md` is up-to-date;
 - Create **signed tag** and push to GitHub;
 - Create a GitHub release and populate the release notes section with what went into `CHANGELOG` earlier.
