@@ -37,11 +37,11 @@ sudo apt install python3-html2text jq
 ```
 #!/bin/sh
 
-reader.py $1 -k mercury_key -w 100 | jq -r '[
+reader.py "$1" -k mercury_key -w 100 | jq -r '[
     (if .title then "# "+.title else empty end),
     (if .author then .author else empty end),
     .content.text
-] | join("\n\n")' | $PAGER
+] | join("\n\n")' | "$PAGER"
 ```
 Note that `mercury_key` needs to be replaced with the API key generated in step 2. The text is piped to the `PAGER`.
 
