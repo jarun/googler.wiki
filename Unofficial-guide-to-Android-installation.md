@@ -1,7 +1,7 @@
 ##### Disclaimer: This is an unofficial guide based on third-party apps. The procedure is unsupported.
 
 1. Install [Termux](https://play.google.com/store/apps/details?id=com.termux) from Google Play
-2. Install `python3` and `curl`
+2. Install `python` and `curl`
 
        pkg install python python-dev curl
 3. Download googler (replace `v3.6` with the latest release) and set as executable
