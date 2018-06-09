@@ -1,4 +1,4 @@
-##### Disclaimer: This is an unofficial guide based on third-party apps. The procedure is unsupported.
+##### Disclaimer: This is an unofficial guide to run googler on Android based on third-party apps. The procedure is unsupported.
 
 1. Install [Termux](https://play.google.com/store/apps/details?id=com.termux) from Google Play
 2. Install `python` and `curl`
