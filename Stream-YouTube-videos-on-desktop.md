@@ -1,13 +1,15 @@
 ![YouTube from googler](https://i.imgur.com/vulQVW8.png)
 
-All you need to stream YouTube videos on your desktop using `googler` is `mvp`.
+All you need to stream YouTube videos on your desktop with `googler` is a media player capable of streaming videos e.g. `mpv`.
+
+### Procedure
 
 Create an alias:
 
     alias yv='googler -w youtube.com --url-handler mpv $argv'
 
-Look up YouTube using the alias `yv`:
+Look up YouTube for videos:
 
     yv fullmetal alchemist all openings
 
-Use the result number to stream the video in `mpv`. Magic!
+Open the search result index to stream the video in `mpv`. Magic!
