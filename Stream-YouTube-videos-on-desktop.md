@@ -10,4 +10,4 @@ Look up YouTube using the alias `yv`:
 
     yv fullmetal alchemist all openings
 
-And use the result number to stream the video in `mpv`. Magic!
+Use the result number to stream the video in `mpv`. Magic!
