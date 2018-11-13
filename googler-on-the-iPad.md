@@ -1,4 +1,4 @@
-This is more of a curiosity than an actual productive activity, but sure enough, you can do it on iOS.
+This is more of a curiosity than an actual productive activity, but sure enough, you can do it on iOS in general.
 
 Download the [Pythonista 3](https://itunes.apple.com/us/app/pythonista-3/id1085978097?mt=8) app (paid, but worth every penny for scripting nerds like me), then install the [StaSh](https://github.com/ywangd/stash) shell (follow the official instructions). While Pythonista can run googler directly, StaSh gives you something resembling a full POSIX shell, complete with clones of pip, wget, etc., and it supports ANSI escape sequences.
 
