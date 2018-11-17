@@ -6,7 +6,7 @@ It's handy to look up an error string on StackOverflow from your terminal withou
 
 Create an alias to look up StackOverflow and open the first result (option `-j`):
 
-    alias luk='googler -j -w stackoverflow.com (xsel)'
-When you encounter an error, _select it with mouse_ and fire `luk` on the terminal.
+    alias so='googler -j -w stackoverflow.com (xsel)'
+When you encounter an error, _select it with mouse_ and fire `so` on the terminal.
 
 If you want to search the results in `googler` and cherry-pick them, remove the `-j` option.
