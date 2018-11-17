@@ -9,4 +9,4 @@ Create an alias to look up StackOverflow and open the first result (option `-j`)
     alias luk='googler -j -w stackoverflow.com (xsel)'
 When you encounter an error, select it using your mouse and fire `luk` on the terminal.
 
-If you want to search the results in `googler` and cherry-pink them, remove the `-j` option.
+If you want to search the results in `googler` and cherry-pick them, remove the `-j` option.
