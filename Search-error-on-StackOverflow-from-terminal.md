@@ -4,7 +4,7 @@
 
 It's handy to look up an error string on StackOverflow from your terminal without having to leave it. `googler` can be set up to do that.
 
-Create an alias to look up StackOverflow and open the first result (option `-j`). E.g., on Fish shell:
+Create an alias to look up StackOverflow and open the first result (option `-j`), e.g., on Fish shell:
 
     alias so='googler -j -w stackoverflow.com (xsel)'
 When you encounter an error, _select it with mouse_ and fire `so` on the terminal.
