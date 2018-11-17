@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://asciinema.org/a/212365"><img src="https://asciinema.org/a/212365.png" alt="Asciicast" width="734"/></a>
+<a href="https://asciinema.org/a/212368"><img src="https://asciinema.org/a/212368.png" alt="Asciicast" width="734"/></a>
 </p>
 
 It's handy to look up an error string on StackOverflow from your terminal without having to leave it. `googler` can be set up to do that.
