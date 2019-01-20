@@ -25,7 +25,9 @@ def main():
         if lines <= 48:
             print(content)
         else:
-            # Use pager for long-form content.
+            # Use pager for long-form content. Of course, detection
+            # criteria could be a lot more sophisticated. This is just a
+            # proof of concept.
             p = subprocess.Popen(['less'], stdin=subprocess.PIPE)
             p.communicate(content.encode('utf-8'))
             p.wait()
