@@ -46,3 +46,12 @@ $ googler --url-handler /path/to/dump-content google
 ```
 
 ![screenshot](https://user-images.githubusercontent.com/4149852/51434563-b197c680-1c31-11e9-9603-f973508285c5.png)
+
+#### Invoke dump-content from googler
+
+To invoke dump-content when searching with `googler`, add the following alias in your shell's rc file:
+
+    alias search='googler --url-handler dump-content googler'
+You can add your personal preferences like language, country etc.
+
+Fire `search` with keywords to read the results directly in the terminal!
