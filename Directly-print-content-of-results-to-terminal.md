@@ -35,6 +35,8 @@ if __name__ == '__main__':
     main()
 ```
 
+You need to install `newspaper` via PyPI: `pip install newspaper3k`.
+
 Now invoke googler with this script:
 
 ```console
