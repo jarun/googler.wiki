@@ -46,3 +46,36 @@ $ googler --url-handler /path/to/dump-content google
 ```
 
 ![screenshot](https://user-images.githubusercontent.com/4149852/51434563-b197c680-1c31-11e9-9603-f973508285c5.png)
+
+To listen to news in the terminal directly, try the following (needs `pico2wave` to convert text to speech):
+
+```
+#!/usr/bin/env python3
+
+import argparse
+import os
+import subprocess
+import tempfile
+
+import newspaper
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('urls', metavar='URL', nargs='+')
+    args = parser.parse_args()
+
+    for url in args.urls:
+        article = newspaper.Article(url)
+        article.download()
+        article.parse()
+        fd, path = tempfile.mkstemp(suffix='.wav')
+        os.close(fd)
+        subprocess.check_call(['pico2wave', '-w', path, '-l', 'en-US', article.text])
+        subprocess.check_call(['mpv', path])
+        os.remove(path)
+
+
+if __name__ == '__main__':
+    main()
+```
