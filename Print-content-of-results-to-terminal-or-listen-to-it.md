@@ -1,4 +1,4 @@
-If for whatever reason you don't want to use a browser, GUI or textual, googler still got you covered due to the flexibility of `--url-handler`. Here is an example.
+If for whatever reason you don't want to use a browser, GUI or textual (e.g. to read the news with option `-N`), googler still got you covered due to the flexibility of `--url-handler`. Here is an example.
 
 Below is a quick content extraction script using the excellent [newspaper](https://github.com/codelucas/newspaper/) library. Let's call it `dump-content`. It dumps extracted content directly to your terminal, or invokes a pager (`less`) if the content is too long. It may take multiple URLs.
 
