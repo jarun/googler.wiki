@@ -7,7 +7,7 @@ All you need to stream YouTube videos on your desktop with `googler` is a media 
 Create an alias:
 
     alias yv='googler -w youtube.com --url-handler mpv $argv'
-    // for Google Videos
+    // for Google Videos (any source)
     alias yv='googler -V --url-handler mpv $argv'
 
 Look up YouTube for videos:
