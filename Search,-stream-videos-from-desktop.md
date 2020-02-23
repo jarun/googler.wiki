@@ -2,7 +2,7 @@
 
 All you need to look up and stream videos on your desktop with `googler` is a media player capable of streaming videos e.g. `mpv`.
 
-### Procedure
+### Steps
 
 Create an alias:
 
