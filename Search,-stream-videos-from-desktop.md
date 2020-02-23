@@ -8,7 +8,7 @@ Create an alias:
 
     // for Google Videos (any source)
     alias v='googler -V --url-handler mpv $argv'
-    // for YouTube videos
+    // for site-specific videos (e.g. YouTube)
     alias yv='googler -w youtube.com --url-handler mpv $argv'
 
 Look up YouTube for videos:
