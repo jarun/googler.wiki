@@ -40,7 +40,7 @@ For example StackOverflow
 
 ```
     query=` echo $url | awk -F/ '{ print $6 }' | tr "-" " "`
-    alacritty -e socli $ url &
+    alacritty -e socli $query &
 ```
 But if a random url is detected then you can use w3m with less to read it in the terminal
 
