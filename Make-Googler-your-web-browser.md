@@ -59,12 +59,12 @@ url=$1
 #checking for url's
 
 if [[ $url == *"youtube.com/watch"* ]]; then
-mpv $url 1>/dev/null 2>/dev/null &
+      mpv $url 1>/dev/null 2>/dev/null &
 elif [[ $url == *"stackoverflow.com/questions/"* ]]; then
-query=`echo $url | awk -F/ '{ print $6 }' | tr "-" " "`
-alacritty -e socli $query &
+      query=`echo $url | awk -F/ '{ print $6 }' | tr "-" " "`
+      alacritty -e socli $query &
 else
-alacritty -e sh -c "w3m -dump $url | less" &
+      alacritty -e sh -c "w3m -dump $url | less" &
 fi
 ```
 
